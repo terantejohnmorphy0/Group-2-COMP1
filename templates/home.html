@@ -1,0 +1,106 @@
+{% extends "fixed.html" %}
+
+<!-- (fixed and dependent)HEADER AREA -->
+{% block header %}
+    <p> Wazzup Beijing! This is the Home Page. </p>
+    <h1> Ano title ng system natin? </h1>
+    <p> Information about essential government requirements for first year students when they graduate. </p>
+{% endblock %}
+
+<!-- (fixed)CONTENT AREA -->
+{% block content %}
+
+    
+    <!-- GOVERNMENT CONTRIBUTIONS -->
+    <p>
+    1.)<a href="{{ url_for('gov_contributions') }}"> Government Contributions/Statutory.
+    </a>
+</p>
+    
+    <ul> <!-- <ul></ul> (unorder list), for bullets.-->
+    <li>
+    <a href="{{ url_for('gov_contributions',_anchor='sss') }}">SSS/GSIS
+    </a>
+</li>
+
+    <li>
+    <a href="{{ url_for('gov_contributions',_anchor='philhealth') }}">Philihealth 
+    </a>
+</li>
+    
+    <li>
+    <a href="{{ url_for('gov_contributions',_anchor='pagibig') }}">Pag-IBIG Fund 
+    </a>
+</li>
+
+    <li>
+    <a href="{{ url_for('gov_contributions',_anchor='tin') }}">Tax Identification Number 
+    </a>
+</li>
+    </ul>
+    
+    <!-- GOVERNMENT-ISSUED IDS -->
+    <p>
+    2.)<a href="{{ url_for('gov_issued_ids') }}"> Government-Issued IDs.
+    </a>
+</p>
+ 
+    <ul>
+    
+    <li> 
+    <a href="{{ url_for('gov_issued_ids',_anchor='postal_id') }}">Postal ID 
+    </a>
+</li>
+
+    <li> 
+    <a href="{{ url_for('gov_issued_ids',_anchor='philippine_passport') }}">Philippine Passport 
+    </a>
+</li>
+
+    <li> 
+    <a href="{{ url_for('gov_issued_ids',_anchor='national_id') }}">National ID (PhilSys) 
+    </a>
+</li>
+
+    <li>
+    <a href="{{ url_for('gov_issued_ids',_anchor='drivers_lisence') }}">Driver's Lisence 
+    </a>
+</li>
+     
+    </ul>
+    
+    <!-- DOCUMENTS -->
+    <p>
+    2.)<a href="{{ url_for('documents') }}"> DOCUMENTS
+    </a>
+</p>
+ 
+    <ul>
+    
+    <li>
+    <a href="{{ url_for('documents',_anchor='psa') }}">PSA Birth Certificate 
+    </a>
+</li>
+
+    <li> 
+    <a href="{{ url_for('documents',_anchor='nbi') }}">NBI Clearance 
+    </a>
+</li>
+    
+    <li> 
+    <a href="{{ url_for('documents',_anchor='police_clearance') }}">Police Clearance 
+    </a>
+</li>
+
+    <li> 
+    <a href="{{ url_for('documents',_anchor='barangay_clearance') }}">Barangay Clearance 
+    </a>
+</li>
+     
+    </ul>
+    
+{% endblock %}
+
+<!-- (fixed)FOOTNOTE AREA -->
+{% block footer %}
+{% endblock %}

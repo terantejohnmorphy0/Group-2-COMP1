@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}GROUP 2{% endblock %}</title>
+</head>
+
+<body>
+
+    <!-- (dependent)HEADER -->
+    <header>
+        <p> THIS IS THE HEADER AREA!</p>
+        {% block header %}
+        {% endblock %}
+    </header>
+
+
+    <!-- NAVIGATION -->
+<nav>
+    <a href="{{url_for('home')}}">Home</a>
+    <a href="#">Guide</a>
+    <a href="#">FAQs</a>
+</nav>
+
+
+    <!-- (dependent)MAIN CONTENT -->
+    <main>
+      <p> THIS IS THE MAIN CONTENT/BODY AREA! </p>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <!-- (fixed)FOOT NOTE -->
+     <footer>
+     <p>THIS IS THE FOOTNOTE AREA!</p>
+     {% block footer %}
+     {% endblock %}
+     </footer>
+
+</body>
+</html>
