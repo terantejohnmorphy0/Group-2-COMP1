@@ -1,0 +1,236 @@
+{
+  "certificates_and_clearances": [
+    {
+      "title": "PSA Birth Certificate",
+      "description": "The PSA Birth Certificate issued by the Philippine Statistics Authority is an official document of a person's identity, citizenship, and civil status where personal information is listed.",
+      "requirements": [
+        {
+          "title": "Requirements for First-Time Applicants",
+          "items": [
+            "Confirmed Appointment (Required for walk-in).",
+            "Completed application form.",
+            "Valid ID (Government-issued ID).",
+            "Authorization letter and valid IDs of both owner and representative (if applying through a representative).",
+            "Payment of required fees."
+          ]
+        }
+      ],
+      "procedure": [
+        {
+          "step": 1,
+          "title": "Registration",
+          "description": "Go to PSA online and book an appointment for the birth certificate."
+        },
+        {
+          "step": 2,
+          "title": "Choose Your Outlet",
+          "description": "Choose your preferred PSA Civil Registry System (CRS) outlet."
+        },
+        {
+          "step": 3,
+          "title": "Select Document",
+          "description": "Choose Birth Certificate and fill out the forms."
+        },
+        {
+          "step": 4,
+          "title": "Choose Day and Time",
+          "description": "Select an open slot on the calendar."
+        },
+        {
+          "step": 5,
+          "title": "Confirmation",
+          "description": "Check your details before confirming your appointment."
+        },
+        {
+          "step": 6,
+          "title": "Payment",
+          "description": "Pay the required fees for the birth certificate."
+        },
+        {
+          "step": 7,
+          "title": "Claiming",
+          "description": "Visit the chosen PSA outlet on your scheduled date with your appointment slip and valid ID, or wait for courier delivery if ordered online."
+        }
+      ],
+      "application_fee": [
+        {
+          "processing_type": "Walk-in (per copy)",
+          "amount": 155,
+          "currency": "PHP"
+        },
+        {
+          "processing_type": "Online Delivery (per copy, depending on service and location)",
+          "amount": 365,
+          "currency": "PHP"
+        }
+      ],
+      "validity": "Valid for life (though some agencies may require a copy issued within the last 6 months).",
+      "links": [
+        {
+          "title": "PSA CRS Appointment System",
+          "url": "https://crs-appointment.psahelpline.ph/"
+        },
+        {
+          "title": "PSA Application Form",
+          "url": "https://psa.gov.ph/application-form"
+        }
+      ]
+    },
+    {
+      "title": "NBI Clearance",
+      "description": "The NBI Clearance is an official document issued by the National Bureau of Investigation that certifies if a person has any pending criminal cases, convictions, or warrants on record.",
+      "requirements": [
+        {
+          "title": "Requirements for First-Time Applicants",
+          "items": [
+            "Online registration.",
+            "Online appointment.",
+            "Reference number and proof of payment of clearance fees.",
+            "Two (2) valid original IDs (Government-issued IDs).",
+            "Barangay Certificate and Oath of Undertaking (if applying as a First-Time Jobseeker under RA 11261 to waive the fee)."
+          ]
+        }
+      ],
+      "procedure": [
+        {
+          "step": 1,
+          "title": "Registration",
+          "description": "Register and book an appointment online at the NBI Clearance website. Enter your active mobile number and email address, complete the information needed, and click the Save Information button. Click Apply for Clearance, select the valid government ID you plan to bring, pick your preferred payment method, and click the Proceed to Payment button."
+        },
+        {
+          "step": 2,
+          "title": "Payment Process",
+          "description": "Pay the fee and save your reference number. Copy, screenshot, or print your reference number—you need it to pay and to enter the branch. Once your portal status shows that your payment is successful, you can proceed to the NBI branch on your appointment date (with a 15-day grace window if you miss the exact target date)."
+        },
+        {
+          "step": 3,
+          "title": "Go to Your Chosen NBI Branch",
+          "description": "Visit the branch for biometrics and bring your reference number (printed or digital), payment receipt/proof, and valid original government-issued IDs. Wear proper attire (no sleeveless shirts, shorts, or slippers) and follow the NBI's rules and regulations. Complete your picture, fingerprint scan, and electronic signature, then double-check your details on the touch screen before printing. Claim your NBI Clearance and check the printed copy for any errors, reporting any immediately to NBI personnel. (Note: If your status shows a 'HIT', you will be given a return date for verification before releasing.)"
+        }
+      ],
+      "application_fee": [
+        {
+          "processing_type": "Regular processing (PHP 130.00 clearance fee + PHP 25.00 system fee)",
+          "amount": 155,
+          "currency": "PHP"
+        },
+        {
+          "processing_type": "First-Time Jobseeker (under RA 11261)",
+          "amount": 0,
+          "currency": "PHP"
+        }
+      ],
+      "validity": "1 year",
+      "links": [
+        {
+          "title": "NBI Clearance Online Registration",
+          "url": "https://clearance.nbi.gov.ph/"
+        }
+      ]
+    },
+    {
+      "title": "Police Clearance",
+      "description": "The Police Clearance is an official document from a police or law enforcement agency showing whether you have a criminal record.",
+      "requirements": [
+        {
+          "title": "Requirements for First-Time Applicants",
+          "items": [
+            "Online registration.",
+            "Online appointment.",
+            "Two (2) valid original IDs (Government-issued IDs).",
+            "Reference number from payment of clearance fees.",
+            "Proof of payment of clearance fees.",
+            "Barangay Certificate and Oath of Undertaking (if applying as a First-Time Jobseeker under RA 11261 to waive the fee)."
+          ]
+        }
+      ],
+      "procedure": [
+        {
+          "step": 1,
+          "title": "Registration",
+          "description": "Go to the NPCS website and click the REGISTER / LOGIN button. Enter your active email address, fill out the needed information, click the CREATE ACCOUNT button, and verify your email. Edit your profile, complete your personal information, and click the SAVE INFORMATION button. Set an appointment by choosing your preferred police station, date, and time."
+        },
+        {
+          "step": 2,
+          "title": "Payment Process",
+          "description": "Select your payment channel (e.g., Landbank, GCash, Maya, 7-Eleven) and settle the online payment. Save your reference number and payment receipt."
+        },
+        {
+          "step": 3,
+          "title": "In-Person Application",
+          "description": "Visit the selected police station on your appointment date for biometrics. Bring your two (2) valid government-issued IDs, payment receipt, and reference number of your NPCS Appointment. Complete the photo capture, fingerprint biometrics, and digital signature, then wait for the verification process and the release of your printed Police Clearance (if a 'HIT' occurs, wait for the station's verification instructions)."
+        }
+      ],
+      "application_fee": [
+        {
+          "processing_type": "Regular processing (plus payment channel transaction fee)",
+          "amount": 150,
+          "currency": "PHP"
+        },
+        {
+          "processing_type": "First-Time Jobseeker (under RA 11261)",
+          "amount": 0,
+          "currency": "PHP"
+        }
+      ],
+      "validity": "6 months",
+      "links": [
+        {
+          "title": "PNP National Police Clearance System (NPCS)",
+          "url": "https://pnpclearance.ph/"
+        }
+      ]
+    },
+    {
+      "title": "Barangay Clearance",
+      "description": "The Barangay Clearance is an official document issued by the barangay that certifies that a person is a resident of the barangay and has no derogatory or criminal record within the community.",
+      "requirements": [
+        {
+          "title": "Requirements for First-Time Applicants",
+          "items": [
+            "Accomplished Barangay Clearance Application Form.",
+            "Valid ID (Government-issued ID showing current address, if available).",
+            "Proof of Residency (e.g., utility bill, lease agreement, or homeowner/landlord endorsement; usually requires at least 6 months of residency).",
+            "Community Tax Certificate (Cedula).",
+            "Payment of Barangay Clearance fees (free for qualified First-Time Jobseekers under RA 11261)."
+          ]
+        }
+      ],
+      "procedure": [
+        {
+          "step": 1,
+          "title": "Registration",
+          "description": "Check your barangay's specific rules (some barangays allow online pre-registration while most accept walk-ins at the Barangay Hall). Fill out the Barangay Clearance Application Form, state the purpose of your request (e.g., employment, ID application, business), and present your valid ID, Proof of Residency, and Cedula."
+        },
+        {
+          "step": 2,
+          "title": "Verification",
+          "description": "The barangay staff will check your residency records and conduct verification to check if you have any pending barangay complaints or blotter records."
+        },
+        {
+          "step": 3,
+          "title": "Payment Process",
+          "description": "Settle the required fees for the clearance at the Barangay Treasurer's window and get an Official Receipt."
+        },
+        {
+          "step": 4,
+          "title": "Claiming",
+          "description": "Wait for the processing time, signature of the Barangay Captain, and official dry seal before claiming your Barangay Clearance."
+        }
+      ],
+      "application_fee": [
+        {
+          "processing_type": "Regular processing (varies depending on barangay and purpose)",
+          "amount": "20 - 100",
+          "currency": "PHP"
+        },
+        {
+          "processing_type": "First-Time Jobseeker (under RA 11261)",
+          "amount": 0,
+          "currency": "PHP"
+        }
+      ],
+      "validity": "6 months to 1 year (depending on the issuing barangay and purpose)"
+    }
+  ]
+}

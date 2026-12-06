@@ -1,0 +1,375 @@
+{
+  "government_ids": [
+    {
+      "title": "Postal Identification Card",
+      "description": "A government-issued identification card that verifies the identity and residential address of its holder.",
+      "requirements": [
+        {
+          "title": "Requirements for First-Time Applicants",
+          "subcategories": [
+            {
+              "title": "I. Application Form",
+              "items": [
+                "One (1) copy of duly-accomplished PID application form (filled out in bold/capital letters using a black or blue ink)."
+              ]
+            },
+            {
+              "title": "II.A. Proof of Identity (Primary IDs)",
+              "description": "Bring the original copy and one (1) photocopy of the following documents. Submit any one (1) of the following:",
+              "items": [
+                "Print out for Digitized National ID.",
+                "PVC National ID.",
+                "Birth Certificate from PSA or Local Civil Registry with receipt issued within six (6) months.",
+                "GSIS UMID Card.",
+                "SSS UMID Card.",
+                "Valid Driver's License.",
+                "Valid Passport.",
+                "Marriage Certificate for Married Women (only if documents and IDs submitted do not bear married name)."
+              ]
+            },
+            {
+              "title": "II.B. Proof of Identity-Secondary IDs (If no available Primary IDs)",
+              "description": "Submit any two (2) of the secondary identification documents, one of which should bear the applicant's photo and signature.",
+              "items": [
+                "BIR ID paper or digitized/Tax Identification Number card.",
+                "Baptismal Certificate.",
+                "Certificate of Birth from the National Commission for Indigenous Peoples (NCIP) for Filipinos belonging to indigenous people.",
+                "Certificate of Birth from the National Commission for Muslim Filipinos (NCMF) for Muslim Filipinos.",
+                "Certificate of Marriage from the NCMF for Muslim Filipinos.",
+                "College or Post-Graduate Transcript of Records with readable seal.",
+                "Confirmation Certificate.",
+                "Elementary or High School Form 137 with readable dry seal for applicants who are 18 years old and below.",
+                "Senior High School Form 137 or any equivalent document with readable dry seal.",
+                "Marriage Certificate in SECPA issued by PSA for those male and female married applicants.",
+                "Marriage Certificate issued by LCR for those male and female married applicants.",
+                "Valid Alumni ID.",
+                "Valid College School or University ID.",
+                "Valid Company ID.",
+                "Valid Integrated Bar of the Philippines ID.",
+                "Valid NBI Clearance bearing digitized photo.",
+                "Valid OWWA ID.",
+                "Valid Pag-IBIG ID.",
+                "Valid PhilHealth ID.",
+                "Valid PRC ID.",
+                "Valid Police Clearance/ID with or without digitized photo.",
+                "Valid Seaman's Book.",
+                "Valid Senior Citizen ID.",
+                "Valid Voter's ID or Voter's Certification.",
+                "Government office and GOCC ID e.g. Armed Forces of the Philippines (AFP ID).",
+                "Certification from the National Council on Disability Affairs (NCDA) and/or Valid PWD ID.",
+                "4Ps ID."
+              ]
+            },
+            {
+              "title": "III. Proof of Address",
+              "description": "The document must be under the name of the applicant. For applicants above 18 years old, submit any one (1) of the following documents showing an address within the Philippines. For minor applicants or those below 18 years old, the document may be in the name of either the father or mother, or legal guardian.",
+              "submission_instructions": "Bring the original copy and one (1) photocopy of the following documents. Submit any one (1) of the following:",
+              "items": [
+                "Original Barangay Certificate of Residency issued within three (3) months prior to PID application.",
+                "Certified True Copy and the Original of the notarized Land or House Lease Contract.",
+                "Certified True Copy and the Original of the Land Title issued by the Land Registration Authority (LRA).",
+                "Certified True Copy and the original of any one Billing Statement or Statement of Account, including but not limited to:"
+              ],
+              "billing_statement_types": [
+                "Bank Statement.",
+                "Credit Card Bill.",
+                "Postpaid Mobile Bill.",
+                "School Billing Statement.",
+                "Utility Bill (Cable, Electric, Internet, Landline, Telephones, Water)."
+              ],
+              "additional_items": [
+                "Valid Local Government ID and/or Municipal ID.",
+                "Barangay Residency ID.",
+                "Insurance Policy and/or Insurance Official Receipt with Policy Number."
+              ]
+            }
+          ]
+        }
+      ],
+      "procedure": [
+        {
+          "step": 1,
+          "title": "Submit the Application Form and Requirements",
+          "description": "Submit the completely filled-out application form, required documents, and payment to any post office. You may get the application form at the post office or download it through the official link below.",
+          "links": [
+            {
+              "title": "Postal ID Application Form",
+              "url": "https://phlpost.gov.ph/news_and_updates/postal-id-application-form/"
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "title": "Proceed to an ID Capture Station",
+          "description": "Once your requirements are approved, proceed to the nearest ID capture station. Your photograph and fingerprints will be digitally captured."
+        },
+        {
+          "step": 3,
+          "title": "Wait for Your Postal ID Delivery",
+          "description": "After completing the ID data capture process, your Postal ID will be delivered to your mailing address."
+        }
+      ],
+      "application_fee": [
+        {
+          "processing_type": "Regular processing",
+          "amount": 550,
+          "currency": "PHP"
+        },
+        {
+          "processing_type": "Rush processing",
+          "amount": 650,
+          "currency": "PHP"
+        }
+      ],
+      "validity": "3 years"
+    },
+    {
+      "title": "Philippine Passport",
+      "description": "An official travel document issued by the Department of Foreign Affairs (DFA) that serves as proof of Filipino citizenship and identity when traveling abroad.",
+      "requirements": [
+        {
+          "title": "Requirements for First-Time Applicants",
+          "items": [
+            "Confirmed online passport appointment.",
+            "Duly accomplished application form.",
+            "Proof of payment (DFA e-receipt).",
+            "PSA-issued Certificate of Live Birth or other accepted proof of Philippine citizenship.",
+            "At least one valid government-issued ID.",
+            "Original documents and photocopies of the required documents."
+          ]
+        }
+      ],
+      "procedure": [
+        {
+          "step": 1,
+          "title": "Schedule an Appointment",
+          "description": "Visit the official DFA Passport Appointment System at https://www.passport.gov.ph/ and select Schedule an Appointment."
+        },
+        {
+          "step": 2,
+          "title": "Fill Out the Application Form",
+          "description": "Provide the required personal information and choose your preferred DFA office, appointment date, and available time."
+        },
+        {
+          "step": 3,
+          "title": "Pay the Passport Fee",
+          "description": "Complete the payment through the available payment channels and wait for your appointment confirmation and application packet."
+        },
+        {
+          "step": 4,
+          "title": "Visit the DFA Office",
+          "description": "Appear personally on your scheduled appointment date. Bring your original documents, valid ID, and photocopies of the requirements."
+        },
+        {
+          "step": 5,
+          "title": "Complete the Passport Processing",
+          "description": "The DFA personnel will verify your documents and capture your photograph, fingerprints, and other biometric information."
+        },
+        {
+          "step": 6,
+          "title": "Receive Your Passport",
+          "description": "Wait for your passport to be released. You may choose the available delivery option or follow the collection instructions provided by the DFA."
+        }
+      ],
+      "application_fee": [
+        {
+          "processing_type": "Regular processing",
+          "amount": 950,
+          "currency": "PHP"
+        },
+        {
+          "processing_type": "Rush processing",
+          "amount": 1200,
+          "currency": "PHP"
+        }
+      ],
+      "validity": [
+        {
+          "applicant_category": "Adults (18 years old and above)",
+          "duration": "10 years"
+        }
+      ],
+      "links": [
+        {
+          "title": "DFA Passport Appointment System",
+          "url": "https://www.passport.gov.ph/appointment"
+        }
+      ]
+    },
+    {
+      "title": "Philippine National ID (PhilSys)",
+      "description": "A government-issued identification document that provides Filipinos and qualified resident aliens with a verifiable proof of identity.",
+      "requirements": [
+        {
+          "title": "Requirements for First-Time Applicants",
+          "items": [
+            "Accomplished PhilSys Registration Form (Form 1A).",
+            "One Accepted Supporting Document."
+          ]
+        },
+        {
+          "title": "Accepted Supporting Documents",
+          "subcategories": [
+            {
+              "title": "Primary Documents",
+              "description": "The registrant is encouraged to bring any of the following primary documents:",
+              "items": [
+                "PSA-issued Certificate of Live Birth and one (1) government-issued identification document which bears a full name, front-facing photograph, and signature or thumb mark.",
+                "Philippine Passport or ePassport issued by the Department of Foreign Affairs (DFA).",
+                "Unified Multi-purpose Identification (UMID) Card issued by the Government Service Insurance System (GSIS) or Social Security System (SSS).",
+                "Student's License Permit or Non-Professional/Professional Driver's License issued by the LTO."
+              ]
+            },
+            {
+              "title": "Secondary Documents",
+              "description": "If the registrant does not have any of the above-mentioned documents.",
+              "items": [
+                "PSA-issued Certificate of Live Birth/ National Statistics Office (NSO)-issued Certificate of Live Birth with Birth Reference Number (BReN).",
+                "Local Civil Registry Office (LCRO)-issued Certificate of Live Birth.",
+                "PSA-issued Report of Birth.",
+                "PSA-issued Certificate of Foundling.",
+                "Integrated Bar of the Philippines (IBP) Identification Card.",
+                "Professional Regulatory Commission (PRC) ID.",
+                "Seaman's Book (Seafarer's Record Book).",
+                "Overseas Workers Welfare Administration (OWWA) ID.",
+                "Senior Citizen's ID issued by the Office of Senior Citizens Affairs (OSCA) and/or Local Government Units (LGU).",
+                "Social Security System (SSS) ID.",
+                "Pantawid Pamilyang Pilipino Program (4Ps) ID.",
+                "License to Own or Possess Firearms (LTOPF).",
+                "National Bureau of Investigation (NBI) Clearance.",
+                "Police Clearance/ID.",
+                "Solo Parent's ID.",
+                "Person with Disability (PWD) ID issued by the National Council of Disability Affairs (NCDA) or its regional counterpart, Office of the Mayor, Department of Social Welfare and Development (DSWD) Office and other participating organizations with a Memorandum of Agreement with the Department of Health (DOH).",
+                "Voter's ID issued by the Commission on Elections (COMELEC).",
+                "Postal ID issued by the Philippine Postal Corporation (PhlPost).",
+                "Taxpayer Identification Number (TIN) ID.",
+                "PhilHealth ID.",
+                "Special Resident Retiree's Visa (SRRV) issued by the Philippine Retirement Authority (PRA).",
+                "National ID from other countries.",
+                "Residence ID from other countries.",
+                "Professional Identification Card issued by the Maritime Industry Authority (MARINA).",
+                "Eligibility Card issued by the Civil Service Commission.",
+                "Dependent's ID issued by the Armed Forces of the Philippines (AFP) and Philippine National Police (PNP)."
+              ]
+            },
+            {
+              "title": "Other Secondary Identification Documents",
+              "description": "The following identification documents shall be accepted as secondary supporting documents provided that they have a front-facing photograph, signature/thumbmark, full name, permanent address, and date of birth.",
+              "items": [
+                "Employee ID.",
+                "School ID (for pre-school, elementary and signature/thumbmark of the ID owner is not required).",
+                "City/Municipal ID.",
+                "Barangay Clearance/Certificate.",
+                "Barangay ID.",
+                "Voter's Certification issued by the COMELEC.",
+                "Certificate of Detention."
+              ]
+            }
+          ]
+        }
+      ],
+      "procedure": [
+        {
+          "step": 1,
+          "title": "Visit a National ID Registration Center",
+          "description": "Go to the nearest designated PhilSys registration center. Online appointments are not required."
+        },
+        {
+          "step": 2,
+          "title": "Fill Out the Registration Form",
+          "description": "Accomplish the PhilSys Registration Form and provide the required personal information."
+        },
+        {
+          "step": 3,
+          "title": "Submit Your Supporting Documents",
+          "description": "Present your original supporting document to the registration personnel for identity verification."
+        },
+        {
+          "step": 4,
+          "title": "Complete the Biometric Capture",
+          "description": "Have your photograph, fingerprints, and iris scan captured at the registration center."
+        },
+        {
+          "step": 5,
+          "title": "Receive Your Transaction Slip",
+          "description": "After completing the registration process, keep your transaction slip or reference number for tracking and inquiries."
+        },
+        {
+          "step": 6,
+          "title": "Wait for Your National ID",
+          "description": "Your information will undergo validation. Once successfully registered, your National ID will be issued. You may also access your Digital National ID through the official channels."
+        }
+      ],
+      "links": [
+        {
+          "title": "Digital National ID",
+          "url": "https://national-id.gov.ph/"
+        }
+      ]
+    },
+    {
+      "title": "Driver's License (Non-Professional)",
+      "description": "A government-issued license from the Land Transportation Office (LTO) that authorizes qualified individuals to operate private motor vehicles.",
+      "requirements": [
+        {
+          "title": "Requirements for Non-Professional Driver's License Applicants",
+          "items": [
+            "Duly accomplished Application for Permits and Licenses (APL) Form.",
+            "Electronically transmitted medical certificate from LTO accredited medical clinic. Submission of one (1) photocopy and presentation of original medical certificate.",
+            "Presentation of original and submission of one (1) photocopy of Practical Driving Course (PDC) Certificate. Electronically transmitted Practical Driving Course (PDC) Certificate.",
+            "Valid Student-Driver's Permit."
+          ]
+        }
+      ],
+      "procedure": [
+        {
+          "step": 1,
+          "title": "Visit an LTO Licensing Office",
+          "description": "Visit an LTO Licensing Office."
+        },
+        {
+          "step": 2,
+          "title": "Submit Your Application",
+          "description": "Submit your completed application and supporting documents."
+        },
+        {
+          "step": 3,
+          "title": "Take the Required Examinations",
+          "description": "Take the required examinations."
+        },
+        {
+          "step": 4,
+          "title": "Pass the Required Tests",
+          "description": "Pass the Automated Theoretical Examination and Practical Driving Test."
+        },
+        {
+          "step": 5,
+          "title": "Pay the Applicable Fees",
+          "description": "Pay the applicable fees."
+        },
+        {
+          "step": 6,
+          "title": "Complete Biometric Data Capture",
+          "description": "Complete biometric data capture."
+        },
+        {
+          "step": 7,
+          "title": "Have Your Information Recorded",
+          "description": "Have your photograph and other required information recorded."
+        },
+        {
+          "step": 8,
+          "title": "Receive Your Driver's License",
+          "description": "Receive your driver's license."
+        },
+        {
+          "step": 9,
+          "title": "Follow LTO Instructions",
+          "description": "Follow the LTO instructions for the release of your license."
+        }
+      ],
+      "validity": "New Driver's License: Five (5) years.",
+      "processing_fee": "Starts at around ₱685 to ₱753."
+    }
+  ]
+}
