@@ -1,0 +1,430 @@
+{
+  "government_memberships": [
+    {
+      "title": "Social Security System (SSS)",
+      "description": "A government social insurance program that provides financial protection to covered Filipino workers and their beneficiaries.",
+      "requirements": [
+        {
+          "title": "Requirements for First-Time Applicants",
+          "subcategories": [
+            {
+              "title": "Acceptable Documents and IDs",
+              "items": [
+                "PSA Birth Certificate",
+                "National ID",
+                "Passport",
+                "Driver's License",
+                "Postal ID",
+                "NBI Clearance",
+                "UMID"
+              ]
+            }
+          ]
+        }
+      ],
+      "procedure": [
+        {
+          "step": 1,
+          "title": "Visit the Official SSS Website",
+          "description": "Go to the official SSS website: https://www.sss.gov.ph/become-an-sss-member"
+        },
+        {
+          "step": 2,
+          "title": "Apply for an SS Number",
+          "description": "Click the option to apply for an SS Number online. Read the instructions and click Start."
+        },
+        {
+          "step": 3,
+          "title": "Complete the Registrant Record Verification",
+          "description": "Fill out the required information, agree to the certification, and submit the form."
+        },
+        {
+          "step": 4,
+          "title": "Check Your Email",
+          "description": "Open the email sent by SSS and click the application link. The link is valid for five calendar days only."
+        },
+        {
+          "step": 5,
+          "title": "Enter Your Personal Information",
+          "description": "Provide the required basic information, contact details, and home address. Select your purpose of registration."
+        },
+        {
+          "step": 6,
+          "title": "Provide Your Social Status and Birthplace",
+          "description": "Enter your civil status and place of birth, then proceed to the next section."
+        },
+        {
+          "step": 7,
+          "title": "Enter Beneficiary Information",
+          "description": "Provide the details of your beneficiaries, such as parents, spouse, and children, if applicable."
+        },
+        {
+          "step": 8,
+          "title": "Create Your My.SSS User ID",
+          "description": "Choose your preferred User ID and enter your height and weight for your Personal Record Application."
+        },
+        {
+          "step": 9,
+          "title": "Review Your Application",
+          "description": "Check all the information you entered. Make sure everything is correct before generating your SS Number."
+        },
+        {
+          "step": 10,
+          "title": "Generate Your SS Number",
+          "description": "Click Generate SS Number and confirm that all the information you provided is true and correct."
+        },
+        {
+          "step": 11,
+          "title": "Upload Supporting Documents",
+          "description": "Upload a readable colored image of an accepted supporting document in JPEG or PDF format, up to 3 MB. SSS also allows applicants to proceed without uploading documents at this stage."
+        },
+        {
+          "step": 12,
+          "title": "Receive Your Confirmation",
+          "description": "Check your email for your SS Number Application Confirmation and download or save the following documents:",
+          "items": [
+            "SS Number Slip",
+            "Transaction Number Slip",
+            "E-1/E-6 Form"
+          ]
+        },
+        {
+          "step": 13,
+          "title": "Activate Your My.SSS Account",
+          "description": "Check your email for the SSS Web Registration activation link and follow the instructions to create your account password."
+        }
+      ],
+      "links": [
+        {
+          "title": "SSS Official Online Registration",
+          "url": "https://www.sss.gov.ph/become-an-sss-member"
+        }
+      ]
+    },
+    {
+      "title": "Government Service Insurance System (GSIS)",
+      "description": "A government insurance institution that provides social security and financial protection to government employees.",
+      "requirements": [
+        {
+          "title": "Requirements for First-Time Applicants",
+          "subcategories": [
+            {
+              "title": "Basic Requirements",
+              "items": [
+                "Accomplished GSIS Membership Information Sheet (MIS).",
+                "Personal information of the applicant.",
+                "Employment information and appointment details."
+              ]
+            },
+            {
+              "title": "Supporting Documents",
+              "items": [
+                "Copy of the signed or attested appointment, if required by the government agency.",
+                "Assumption of Duty, if required by the government agency.",
+                "Other supporting documents requested by the agency's Human Resource (HR) Office or Agency Authorized Officer (AAO)."
+              ]
+            }
+          ]
+        }
+      ],
+      "procedure": [
+        {
+          "step": 1,
+          "title": "Secure Government Employment",
+          "description": "First, obtain employment in a government agency covered by GSIS. Membership coverage depends on the employee's eligibility and applicable GSIS rules."
+        },
+        {
+          "step": 2,
+          "title": "Coordinate with the HR Office",
+          "description": "Contact your agency's Human Resource (HR) Office or Agency Authorized Officer (AAO) to ask about the applicable GSIS membership registration requirements and procedures."
+        },
+        {
+          "step": 3,
+          "title": "Obtain the Membership Information Sheet (MIS)",
+          "description": "Request the required GSIS Membership Information Sheet (MIS) from the HR Office or AAO."
+        },
+        {
+          "step": 4,
+          "title": "Prepare the Necessary Documents",
+          "description": "Complete the MIS with accurate personal and employment information. Prepare the appointment documents and other supporting requirements requested by your agency."
+        },
+        {
+          "step": 5,
+          "title": "Submit the Requirements",
+          "description": "Submit the accomplished MIS and supporting documents to the designated HR Office or AAO for processing."
+        },
+        {
+          "step": 6,
+          "title": "Wait for Membership Registration Processing",
+          "description": "The designated AAO or authorized agency personnel will process and submit the employee's membership information to GSIS through the applicable agency procedures."
+        },
+        {
+          "step": 7,
+          "title": "Verify Your GSIS Membership",
+          "description": "Follow up with your HR Office or AAO to confirm that your membership has been processed. Ask for your Business Partner (BP) Number and instructions on accessing your GSIS member records."
+        }
+      ],
+      "important_note": [
+        "The exact documentary requirements and processing procedures may vary depending on the government agency. Applicants should coordinate with their respective HR Office or AAO for the applicable process."
+      ],
+      "links": [
+        {
+          "title": "GSIS Official Website",
+          "url": "https://www.gsis.gov.ph"
+        }
+      ]
+    },
+    {
+      "title": "Philippine Health Insurance Corporation (PhilHealth)",
+      "description": "A government corporation that administers the National Health Insurance Program (NHIP) and provides health insurance coverage to qualified Filipinos.",
+      "requirements": [
+        {
+          "title": "Requirements",
+          "items": [
+            "Duly accomplished PhilHealth Member Registration Form (PMRF)",
+            "At least one valid government-issued ID for proof of identity (Passport, National ID, Driver's License, or other acceptable IDs) and/or a PSA-issued birth certificate."
+          ]
+        }
+      ],
+      "procedure": [
+        {
+          "step": 1,
+          "title": "Visit the Official PhilHealth Website",
+          "description": "Visit the official PhilHealth website at https://www.philhealth.gov.ph and navigate to the Online Services section to access the Member Portal."
+        },
+        {
+          "step": 2,
+          "title": "Select the Appropriate Registration Option",
+          "description": "Access the PhilHealth Member Portal and choose the membership registration option if you do not yet have a PhilHealth Identification Number (PIN). Do not select the regular login or account creation option if you have not been issued a PIN."
+        },
+        {
+          "step": 3,
+          "title": "Provide the Required Information",
+          "description": "Follow the instructions on the official registration page and provide the requested information, such as your email address and other necessary details. Complete any verification process required by the portal."
+        },
+        {
+          "step": 4,
+          "title": "Complete the Membership Registration Form",
+          "description": "Fill out the PhilHealth Member Registration Form (PMRF) with accurate personal information, contact details, residential address, citizenship, civil status, and other applicable information."
+        },
+        {
+          "step": 5,
+          "title": "Prepare and Submit Supporting Documents",
+          "description": "Prepare the required identification or supporting documents, such as a PSA-issued Birth Certificate or an acceptable government-issued ID, when requested by PhilHealth. Follow the instructions provided by the registration channel regarding document submission."
+        },
+        {
+          "step": 6,
+          "title": "Review Your Information",
+          "description": "Carefully review the information provided in your PMRF and registration application. Ensure that all details are accurate and complete before submitting."
+        },
+        {
+          "step": 7,
+          "title": "Submit Your Registration",
+          "description": "Submit the completed registration through the available official online registration facility, if applicable. Applicants who register through their employer should submit two copies of the accomplished PMRF to their HR Department. Applicants registering under the informal economy may submit two copies to a PhilHealth Local Health Insurance Office (LHIO) or PhilHealth Express outlet."
+        },
+        {
+          "step": 8,
+          "title": "Receive Your PhilHealth Identification Number",
+          "description": "Wait for PhilHealth to process your registration. Once registered, obtain your PhilHealth Identification Number (PIN) and Member Data Record (MDR). Keep a copy of your membership information for future transactions."
+        }
+      ],
+      "links": [
+        {
+          "title": "PhilHealth Official Online Membership Registration",
+          "url": "https://memberinquiry.philhealth.gov.ph/member/pinApplication.xhtml"
+        }
+      ]
+    },
+    {
+      "title": "Pag-IBIG Fund (Home Development Mutual Fund)",
+      "description": "A government-owned corporation that manages the savings of Filipino workers and provides affordable housing financing and other financial benefits to its members.",
+      "requirements": [
+        {
+          "title": "Requirements for First-Time Applicants",
+          "subcategories": [
+            {
+              "title": "Basic Requirements",
+              "items": [
+                "Duly accomplished Member's Data Form.",
+                "One (1) valid identification document acceptable to Pag-IBIG Fund."
+              ]
+            },
+            {
+              "title": "Acceptable Identification Documents",
+              "items": [
+                "National ID.",
+                "Philippine Passport or passport issued by a foreign government.",
+                "Driver's License.",
+                "Professional Regulation Commission (PRC) ID.",
+                "National Bureau of Investigation (NBI) Clearance.",
+                "Police Clearance.",
+                "Postal ID.",
+                "Voter's ID.",
+                "Tax Identification Number (TIN) ID.",
+                "Barangay Certificate or Barangay ID bearing the member's photograph.",
+                "Government Service Insurance System (GSIS) e-Card.",
+                "Social Security System (SSS) Card.",
+                "Other identification documents accepted by Pag-IBIG Fund."
+              ]
+            }
+          ]
+        }
+      ],
+      "procedure": [
+        {
+          "step": 1,
+          "title": "Visit the Official Pag-IBIG Website",
+          "description": "Visit the official Pag-IBIG Fund website at https://www.pagibigfund.gov.ph/ and navigate to the Virtual Pag-IBIG membership registration service."
+        },
+        {
+          "step": 2,
+          "title": "Select the Membership Registration Option",
+          "description": "Open Virtual Pag-IBIG, select the Be a Member option, and proceed to Register to start your first-time membership registration."
+        },
+        {
+          "step": 3,
+          "title": "Enter Your Personal Information",
+          "description": "Complete the Member's Data Form (MDF) by providing your accurate personal information, including your full name, date of birth, place of birth, current address, contact details, and other required information."
+        },
+        {
+          "step": 4,
+          "title": "Provide Your Identification and Other Required Documents",
+          "description": "Follow the portal's instructions for submitting the required scanned identification document and other supporting documents. Proof of income is not required for applicants who are not yet employed or are first-time jobseekers."
+        },
+        {
+          "step": 5,
+          "title": "Review Your Registration Information",
+          "description": "Carefully review all the information and documents provided. Make sure your personal details are accurate and complete before submitting your registration."
+        },
+        {
+          "step": 6,
+          "title": "Submit Your Membership Registration",
+          "description": "Submit the completed MDF and required supporting documents through Virtual Pag-IBIG. Wait for the registration to be reviewed and processed by Pag-IBIG Fund."
+        },
+        {
+          "step": 7,
+          "title": "Save Your Registration Tracking Number",
+          "description": "After successful submission, save your Registration Tracking Number (RTN), which will be sent through SMS or email, as applicable. Keep this number for reference while waiting for your permanent Pag-IBIG Membership Identification (MID) Number."
+        },
+        {
+          "step": 8,
+          "title": "Obtain Your Pag-IBIG MID Number",
+          "description": "After your registration has been processed and approved, obtain your permanent Pag-IBIG MID Number. Keep a copy of your registration details for future membership transactions."
+        }
+      ],
+      "links": [
+        {
+          "title": "Pag-IBIG Fund Official Membership Registration",
+          "url": "https://www.pagibigfundservices.com/virtualpagibig/Membership.aspx"
+        }
+      ]
+    },
+    {
+      "title": "Tax Identification Number (TIN)",
+      "description": "A nine-digit number issued by the Bureau of Internal Revenue (BIR) to taxpayers for tax-related transactions and records.",
+      "requirements": [
+        {
+          "title": "Requirements for First-Time Applicants",
+          "items": [
+            "BIR Form 1904.",
+            "Valid government-issued ID (e.g. National ID, Passport, Driver's License, Postal ID, UMID) that shows the name, address, and birthdate of the applicant. In case the ID has no address, any proof of residence (1 scanned copy)."
+          ]
+        },
+        {
+          "title": "Additional Document (For First-Time Jobseekers)",
+          "items": [
+            "Barangay Certification that the applicant is a resident of the barangay and is a First Time Job Seeker (1 scanned copy)."
+          ]
+        }
+      ],
+      "procedure": [
+        {
+          "step": 1,
+          "title": "Visit the Official BIR Website",
+          "description": "Visit the https://www.bir.gov.ph/home BIR website and access the Online Registration and Update System (ORUS)."
+        },
+        {
+          "step": 2,
+          "title": "Open the ORUS Portal",
+          "description": "Visit https://orus.bir.gov.ph/ and select New Registration."
+        },
+        {
+          "step": 3,
+          "title": "Select Individual Registration",
+          "description": "Choose As an Individual and click Create an Account."
+        },
+        {
+          "step": 4,
+          "title": "Create an ORUS Account",
+          "description": "Read and agree to the Terms of Service and User Agreement. Select Taxpayer and Without Existing TIN."
+        },
+        {
+          "step": 5,
+          "title": "Select the Registration Type",
+          "description": "Choose Get TIN for Filipino Citizen – E.O. 98 / One-Time Taxpayer, then select Executive Order No. 98 – Filipino Citizen."
+        },
+        {
+          "step": 6,
+          "title": "Enter Your Account Information",
+          "description": "Provide your first name, middle name, last name, date of birth, civil status, gender, and permanent email address. Create a password and complete the security verification."
+        },
+        {
+          "step": 7,
+          "title": "Verify Your Email Address",
+          "description": "Check your email for the ORUS account verification link. Click Verify Your Account within 24 hours to activate your account."
+        },
+        {
+          "step": 8,
+          "title": "Log In to Your ORUS Account",
+          "description": "Return to the ORUS website, enter your registered email address and password, and click Login."
+        },
+        {
+          "step": 9,
+          "title": "Select New Registration",
+          "description": "From your account homepage, select New Registration, choose As an Individual, and click Fill-up Registration Form (1904)."
+        },
+        {
+          "step": 10,
+          "title": "Complete the Registration Form",
+          "description": "Provide your personal information, including your place of birth, mother's maiden name, father's name, contact number, and email address."
+        },
+        {
+          "step": 11,
+          "title": "Enter Your Residential Address",
+          "description": "Provide your complete residential address, including your street, barangay, city or municipality, and ZIP code."
+        },
+        {
+          "step": 12,
+          "title": "Provide Additional Information",
+          "description": "Complete the authorized representative section, if applicable, and provide spouse information if you are married. Proceed to the next section if these are not applicable."
+        },
+        {
+          "step": 13,
+          "title": "Upload the Required Documents",
+          "description": "Upload a scanned copy of your valid government-issued ID and a selfie holding the same ID. First-time jobseekers should also prepare the required Barangay Certification."
+        },
+        {
+          "step": 14,
+          "title": "Review and Submit Your Application",
+          "description": "Review all the information and uploaded documents on the Summary page. Check the required declarations and click Submit Application."
+        },
+        {
+          "step": 15,
+          "title": "Save Your Application Reference Number",
+          "description": "After submission, save your Application Reference Number (ARN) and take note of the Revenue District Office (RDO) assigned to process your application."
+        },
+        {
+          "step": 16,
+          "title": "Receive Your TIN",
+          "description": "Wait for the BIR's approval notification through your registered email. Once approved, log in to your ORUS account, open the Profile section, and check your newly issued TIN. The BIR guide indicates notification of the application result within three working days."
+        }
+      ],
+      "links": [
+        {
+          "title": "TIN Official Online Registration",
+          "url": "https://orus.bir.gov.ph"
+        }
+      ]
+    }
+  ]
+}

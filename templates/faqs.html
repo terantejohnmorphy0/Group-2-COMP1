@@ -1,6 +1,152 @@
+
 {% extends "fixed.html" %}
 
+<title>{% block title %}FAQs{% endblock %}</title>
+
+{% block header %}
+    <h1>Frequently Asked Questions</h1>
+    <p>Find answers to common questions about essential government requirements.</p>
+{% endblock %}
+
+
+<!-- CONTENT AREA -->
 {% block content %}
-    <h2>Hellow, this is the FAQs Page.</h2>
-    <p></p>
+
+    <!-- FAQs ID anchors -->
+    <h2>FAQs Navigation</h2>
+
+    <p><a href="{{ url_for('faqs', _anchor='faqs_gen_first_job') }}">
+            General & First-Time Jobseekers
+        </a></p>
+
+    <p><a href="{{ url_for('faqs', _anchor='faqs_postal_id') }}">
+            Postal Identification Card (Postal ID)
+        </a></p>
+
+    <p><a href="{{ url_for('faqs', _anchor='faqs_phil_passport') }}">
+            Philippine Passport
+        </a></p>
+
+    <p><a href="{{ url_for('faqs', _anchor='faqs_natl_id') }}">
+            Philippine National ID (PhilSys)
+        </a></p>
+
+    <p><a href="{{ url_for('faqs', _anchor='faqs_drivers_license') }}">
+            Driver's License (Non-Professional)
+        </a></p>
+
+    <p><a href="{{ url_for('faqs', _anchor='faqs_psa') }}">
+            PSA Birth Certificate
+        </a></p>
+
+    <p><a href="{{ url_for('faqs', _anchor='faqs_nbi') }}">
+            NBI Clearance
+        </a></p>
+
+    <p><a href="{{ url_for('faqs', _anchor='faqs_police_clearance') }}">
+            Police Clearance
+        </a></p>
+
+    <p><a href="{{ url_for('faqs', _anchor='faqs_brgy_clearance') }}">
+            Barangay Clearance
+        </a></p>
+
+    <p><a href="{{ url_for('faqs', _anchor='faqs_sss') }}">
+            Social Security System (SSS)
+        </a></p>
+
+    <p><a href="{{ url_for('faqs', _anchor='faqs_gsis') }}">
+            Government Service Insurance System (GSIS)
+        </a></p>
+
+    <p><a href="{{ url_for('faqs', _anchor='faqs_philhealth') }}">
+            Philippine Health Insurance Corporation (PhilHealth)
+        </a></p>
+
+    <p><a href="{{ url_for('faqs', _anchor='faqs_pagibig') }}">
+            Pag-IBIG Fund (HDMF)
+        </a></p>
+
+    <p><a href="{{ url_for('faqs', _anchor='faqs_tin') }}">
+            Tax Identification Number (TIN)
+        </a></p>
+
+
+    <hr>
+
+    {% for faqs in faq %}
+
+        <!-- FAQs IDs -->
+
+        {% if faqs["category"] == "General & First-Time Jobseekers" %}
+            <section id="faqs_gen_first_job">
+
+        {% elif faqs["category"] == "Postal Identification Card (Postal ID)" %}
+            <section id="faqs_postal_id">
+
+        {% elif faqs["category"] == "Philippine Passport" %}
+            <section id="faqs_phil_passport">
+
+        {% elif faqs["category"] == "Philippine National ID (PhilSys)" %}
+            <section id="faqs_natl_id">
+
+        {% elif faqs["category"] == "Driver's License (Non-Professional)" %}
+            <section id="faqs_drivers_license">
+
+        {% elif faqs["category"] == "PSA Birth Certificate" %}
+            <section id="faqs_psa">
+
+        {% elif faqs["category"] == "NBI Clearance" %}
+            <section id="faqs_nbi">
+
+        {% elif faqs["category"] == "Police Clearance" %}
+            <section id="faqs_police_clearance">
+
+        {% elif faqs["category"] == "Barangay Clearance" %}
+            <section id="faqs_brgy_clearance">
+
+        {% elif faqs["category"] == "Social Security System (SSS)" %}
+            <section id="faqs_sss">
+
+        {% elif faqs["category"] == "Government Service Insurance System (GSIS)" %}
+            <section id="faqs_gsis">
+
+        {% elif faqs["category"] == "Philippine Health Insurance Corporation (PhilHealth)" %}
+            <section id="faqs_philhealth">
+
+        {% elif faqs["category"] == "Pag-IBIG Fund (HDMF)" %}
+            <section id="faqs_pagibig">
+
+        {% elif faqs["category"] == "Tax Identification Number (TIN)" %}
+            <section id="faqs_tin">
+
+        {% endif %}
+
+
+            <!-- Category Heading -->
+
+            <h2>{{ faqs["category"] }}</h2>
+
+
+            <!-- Questions and Answers -->
+
+            {% for questions in faqs["questions"] %}
+            
+            <details>
+
+                <summary>{{ questions["question"] }}</summary>
+
+                <p>{{ questions["answer"] }}</p>
+                
+            </details>
+
+
+            {% endfor %}
+
+        </section>
+
+        <hr>
+
+    {% endfor %}
+
 {% endblock %}

@@ -1,20 +1,197 @@
-{% extends "fixed.html" %} 
+
+{% extends "fixed.html" %}
+
+<title>{% block title %}Government-Issued IDs{% endblock %}</title>
 
 {% block header %}
-<p>Wazzup Beijing! This is the Government-Issued ID page.
-</p>
-<h1> Government-Issued IDs </h1>
+    <h1>Government-Issued IDs</h1>
+    <p>Wazzup Beijing! This is the Government-Issued ID page.</p>
 {% endblock %}
 
 <!-- CONTENT AREA -->
 {% block content %}
 
-<h2 id="postal_id">Postal ID</h2>
+    {% for government_ids in gov_iss_data %}
 
-<h2 id="philippine_passport">Philippine Passport</h2>
+        <!-- ID Anchor -->
+        {% if government_ids["title"] == "Postal Identification Card" %}
+        <section id="postal_id">
 
-<h2 id="national_id">National ID (PhilSys)</h2>
+        {% elif government_ids["title"] == "Philippine Passport" %}
+        <section id="philippine_passport">
 
-<h2 id="drivers_lisence">Driver's Lisence</h2>
+        {% elif government_ids["title"] == "Philippine National ID (PhilSys)" %}
+        <section id="national_id">
+
+        {% elif government_ids["title"] == "Driver's License (Non-Professional)" %}
+        <section id="drivers_license">
+
+        {% else %}
+        <section>
+        {% endif %}
+
+            <!-- Title and Description -->
+            <h2>{{ government_ids["title"] }}</h2>
+            <p>{{ government_ids["description"] }}</p>
+
+            <!-- Requirements -->
+            <details>
+                <summary>Requirements</summary>
+
+                {% for requirements in government_ids["requirements"] %}
+
+                    <h4>{{ requirements["title"] }}</h4>
+
+                    {% if requirements.get("subcategories") %}
+
+                        {% for subcategories in requirements["subcategories"] %}
+
+                            <h5>{{ subcategories["title"] }}</h5>
+
+                            {% if subcategories.get("description") %}
+                                <p>{{ subcategories["description"] }}</p>
+                            {% endif %}
+
+                            <ul>
+                                {% for items in subcategories["items"] %}
+                                    <li>{{ items }}</li>
+                                {% endfor %}
+                            </ul>
+
+                            {% if subcategories.get("submission_instructions") %}
+                                <p>{{ subcategories["submission_instructions"] }}</p>
+                            {% endif %}
+
+                            {% if subcategories.get("billing_statement_types") %}
+                                <h5>Accepted Billing Statement Types</h5>
+                                <ul>
+                                    {% for types in subcategories["billing_statement_types"] %}
+                                        <li>{{ types }}</li>
+                                    {% endfor %}
+                                </ul>
+                            {% endif %}
+
+                            {% if subcategories.get("additional_items") %}
+                                <h5>Additional Items</h5>
+                                <ul>
+                                    {% for items in subcategories["additional_items"] %}
+                                        <li>{{ items }}</li>
+                                    {% endfor %}
+                                </ul>
+                            {% endif %}
+
+                        {% endfor %}
+
+                    {% elif requirements.get("items") %}
+
+                        <ul>
+                            {% for items in requirements["items"] %}
+                                <li>{{ items }}</li>
+                            {% endfor %}
+                        </ul>
+
+                    {% endif %}
+
+                {% endfor %}
+
+            </details>
+
+            <!-- Procedure -->
+            <details>
+                <summary>Procedure</summary>
+
+                {% for procedure in government_ids["procedure"] %}
+
+                    <h4>Step {{ procedure["step"] }}: {{ procedure["title"] }}</h4>
+
+                    <p>{{ procedure["description"] | linkify | safe }}</p>
+
+                    {% if procedure.get("items") %}
+                        <ul>
+                            {% for items in procedure["items"] %}
+                                <li>{{ items }}</li>
+                            {% endfor %}
+                        </ul>
+                    {% endif %}
+
+                    {% if procedure.get("links") %}
+                        {% for links in procedure["links"] %}
+                            <p>
+                                <a href="{{ links['url'] }}" target="_blank" rel="noopener noreferrer">
+                                    {{ links["title"] }}
+                                </a>
+                            </p>
+                        {% endfor %}
+                    {% endif %}
+
+                {% endfor %}
+
+            </details>
+
+            <!-- Application Fee -->
+            {% if government_ids.get("application_fee") %}
+                <details>
+                    <summary>Application Fees</summary>
+
+                    {% for fees in government_ids["application_fee"] %}
+                        <p>
+                            {{ fees["processing_type"] }}:
+                            {{ fees["amount"] }} {{ fees["currency"] }}
+                        </p>
+                    {% endfor %}
+
+                </details>
+            {% endif %}
+
+            <!-- Processing Fee -->
+            {% if government_ids.get("processing_fee") %}
+                <details>
+                    <summary>Processing Fee</summary>
+                    <p>{{ government_ids["processing_fee"] }}</p>
+                </details>
+            {% endif %}
+
+            <!-- Validity -->
+            {% if government_ids.get("validity") %}
+                <details>
+                    <summary>Validity</summary>
+
+                    {% if government_ids["validity"] is string %}
+                        <p>{{ government_ids["validity"] }}</p>
+
+                    {% else %}
+                        <ul>
+                            {% for validity in government_ids["validity"] %}
+                                <li>
+                                    {{ validity["applicant_category"] }}:
+                                    {{ validity["duration"] }}
+                                </li>
+                            {% endfor %}
+                        </ul>
+                    {% endif %}
+
+                </details>
+            {% endif %}
+
+            <!-- Official Links  -->
+            {% if government_ids.get("links") %}
+       
+                    <h3>Official Links</h3>
+
+                    {% for links in government_ids["links"] %}
+                        <p>
+                            <a href="{{ links['url'] }}" target="_blank" rel="noopener noreferrer">
+                                {{ links["title"] }}
+                            </a>
+                        </p>
+                    {% endfor %}
+
+            {% endif %}
+
+        </section>
+
+        <hr>
+
+    {% endfor %}
 
 {% endblock %}

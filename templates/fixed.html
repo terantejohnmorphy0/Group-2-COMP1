@@ -1,44 +1,119 @@
-
 <!DOCTYPE html>
+
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="viewport"   
+    
+    content="width=device-width, initial-scale=1.0">
+    
     <title>{% block title %}GROUP 2{% endblock %}</title>
+    
+    <link rel="stylesheet"
+    
+    href="{{ url_for('static', filename='design.css') }}">
+    
+    
 </head>
 
-<body>
+    <body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+    
+    <div class="logo"></div>
+    
+    <!-- Search bar -->
+    <form class="search_bar">
+    
+    <img src = "{{ url_for('static', filename='search.jpg') }}" alt="search">
+    
+    <input type="search" 
+    
+    name="query"
+    
+    placeholder="Enter Keywords.">
+    
+    <!-- Menu button -->
+    <button type="submit">
+    
+    </button>
+    
+</form>
+    
+    <button class="menu"
+    
+    id="menu"
+    
+    aria-label="open menu"
+    
+    aria-expanded="false">
+    ☰
+    
+</button>
+    
+    <div class="nav_links">
+    
+    <a href="{{ url_for('home') }}">Home</a>
+    
+    <a href="{{ url_for('guide') }}">Guide</a>
+    
+    <!-- FAQs anchors -->
+    <a href="{{ url_for('faqs') }}">FAQs</a>
+    
+    </div>
+    
+</nav>
+
+<hr>
 
     <!-- (dependent)HEADER -->
     <header>
-        <p> THIS IS THE HEADER AREA!</p>
+    
         {% block header %}
         {% endblock %}
-    </header>
+        
+</header>
 
+<hr>
 
-    <!-- NAVIGATION -->
-<nav>
-    <a href="{{url_for('home')}}">Home</a>
-    <a href="#">Guide</a>
-    <a href="#">FAQs</a>
-</nav>
-
-
-    <!-- (dependent)MAIN CONTENT -->
+    <!-- (dependent)MAIN CONTENT/BODY -->
     <main>
-      <p> THIS IS THE MAIN CONTENT/BODY AREA! </p>
+    
         {% block content %}
         {% endblock %}
-    </main>
+        
+</main>
 
+<hr>
     <!-- (fixed)FOOT NOTE -->
      <footer>
-     <p>THIS IS THE FOOTNOTE AREA!</p>
+     
      {% block footer %}
      {% endblock %}
-     </footer>
+     
+</footer>
 
+    <!-- MENU BUTTON INTERACTION (java script) -->
+<script>
+
+    const menuButton = document.getElementById("menu");
+    
+    const navLinks = document.querySelector(".nav_links");
+
+    menuButton.addEventListener("click", function() {
+
+        navLinks.classList.toggle("active");
+
+        const isOpen = navLinks.classList.contains("active");
+
+        menuButton.setAttribute("aria-expanded", isOpen);
+
+    });
+
+</script>
 </body>
 </html>

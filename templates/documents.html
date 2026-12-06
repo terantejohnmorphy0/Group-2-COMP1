@@ -1,20 +1,134 @@
-{% extends "fixed.html" %} 
+{% extends "fixed.html" %}
+
+<title>{% block title %}Documents{% endblock %}</title>
 
 {% block header %}
-<p>Wazzup Beijing! This is the Documents page.
-</p>
-<h1> Documents </h1>
+    <h1>Documents</h1>
+    <p>Wazzup Beijing! This is the Documents page.</p>
 {% endblock %}
 
 <!-- CONTENT AREA -->
 {% block content %}
 
-<h2 id="psa">PSA Birth Certificate</h2>
+    {% for certificates_and_clearances in doc %}
 
-<h2 id="nbi">NBI Clearance</h2>
+        <!-- ID Anchor -->
+        {% if certificates_and_clearances["title"] == "PSA Birth Certificate" %}
+        <section id="psa">
 
-<h2 id="police_clearance">Police Clearance</h2>
+        {% elif certificates_and_clearances["title"] == "NBI Clearance" %}
+        <section id="nbi">
 
-<h2 id="barangay_clearance">Barangay Clearance</h2>
+        {% elif certificates_and_clearances["title"] == "Police Clearance" %}
+        <section id="police_clearance">
+
+        {% elif certificates_and_clearances["title"] == "Barangay Clearance" %}
+        <section id="barangay_clearance">
+
+        {% endif %}
+
+            <!-- Name -->
+            <h2>{{ certificates_and_clearances["title"] }}</h2>
+
+            <p>{{ certificates_and_clearances["description"] }}</p>
+
+            <!-- Requirements -->
+        <details>
+            <summary>Requirements</summary>
+
+            {% for requirements in certificates_and_clearances["requirements"] %}
+
+                <h4>{{ requirements["title"] }}</h4>
+
+                {% if requirements.get("items") %}
+
+                    <ul>
+                        {% for items in requirements["items"] %}
+                            <li>{{ items }}</li>
+                        {% endfor %}
+                    </ul>
+
+                {% endif %}
+
+            {% endfor %}
+
+</details>
+
+            <!-- Procedure -->
+      <details>
+            <summary>Procedure</summary>
+
+            {% for procedure in certificates_and_clearances["procedure"] %}
+
+                <h4>Step {{ procedure["step"] }}: {{ procedure["title"] }}</h4>
+
+                <p>{{ procedure["description"] }}</p>
+
+                {% if procedure.get("items") %}
+                    <ul>
+                        {% for items in procedure["items"] %}
+                            <li>{{ items }}</li>
+                        {% endfor %}
+                    </ul>
+                {% endif %}
+
+            {% endfor %}
+            
+     </details>
+           
+
+            <!-- Application Fee -->
+            {% if certificates_and_clearances.get("application_fee") %}
+       
+       <details>
+                <summary>Application Fees</summary>
+
+                {% for fees in certificates_and_clearances["application_fee"] %}
+
+                    <p>
+                        {{ fees["processing_type"] }}:
+                        {{ fees["amount"] }} {{ fees["currency"] }}
+                    </p>
+
+                {% endfor %}
+
+            {% endif %}
+
+</details>
+
+            <!-- Validity -->
+            {% if certificates_and_clearances.get("validity") %}
+           
+           <details>
+                <summary>Validity</summary>
+
+                <p>{{ certificates_and_clearances["validity"] }}</p>
+
+            {% endif %}
+            
+            </details>
+
+            <!-- Official Links -->
+            {% if certificates_and_clearances.get("links") %}
+
+                <h3>Official Links</h3>
+
+                {% for links in certificates_and_clearances["links"] %}
+
+                    <p>
+                        <a href="{{ links['url'] }}" target="_blank" rel="noopener noreferrer">
+                            {{ links["title"] }}
+                        </a>
+                    </p>
+
+                {% endfor %}
+
+            {% endif %}
+
+        </section>
+
+        <hr>
+
+    {% endfor %}
 
 {% endblock %}

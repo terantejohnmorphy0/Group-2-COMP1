@@ -1,0 +1,286 @@
+{
+  "faqs": [
+    {
+      "category": "General & First-Time Jobseekers",
+      "questions": [
+        {
+          "question": "Which government IDs or documents should I apply for first if I don't have any valid IDs yet?",
+          "answer": "Start with a PSA Birth Certificate and a Barangay Clearance or Barangay ID. Once you have those, you can apply for a Philippine National ID (PhilSys) or a Postal ID, which can then be used as primary or secondary IDs for your Passport, NBI Clearance, and government memberships."
+        },
+        {
+          "question": "How can I waive the fees for clearances and certificates as a First-Time Jobseeker?",
+          "answer": "Under Republic Act No. 11261 (First-Time Jobseekers Assistance Act), you can avail of a one-time fee waiver for documents such as NBI Clearance, Police Clearance, and Barangay Clearance by presenting a Barangay Certification stating that you are a resident and a first-time jobseeker, along with a signed Oath of Undertaking."
+        },
+        {
+          "question": "Can I apply for SSS, PhilHealth, Pag-IBIG, and TIN even if I am not employed yet?",
+          "answer": "Yes. You can register online for your SSS Number, PhilHealth PIN, Pag-IBIG MID Number, and BIR TIN (under Executive Order No. 98) prior to employment so your numbers are ready when your employer requests them."
+        },
+        {
+          "question": "Should I bring photocopies of my documents even if the agency asks for original copies?",
+          "answer": "Yes. Almost all agencies (such as DFA, PhlPost, LTO, and PhilHealth) require both the original document for verification and at least one (1) to two (2) photocopies for their file."
+        },
+        {
+          "question": "What should I wear when visiting government offices for biometrics or ID capture?",
+          "answer": "Wear decent, proper attire (collared shirt or sleeved top, long pants, and closed shoes). Offices like the NBI, PNP, DFA, and LTO strictly enforce dress codes and prohibit sleeveless shirts, sando, shorts, and slippers."
+        }
+      ]
+    },
+    {
+      "category": "Postal Identification Card (Postal ID)",
+      "questions": [
+        {
+          "question": "What is the purpose of a Philippine Postal ID?",
+          "answer": "The Postal ID is a government-issued identification card issued by PhlPost that verifies both the identity and residential address of its holder."
+        },
+        {
+          "question": "What if I don't have any Primary IDs when applying for a Postal ID?",
+          "answer": "If you do not have any Primary IDs, you can submit any two (2) Secondary IDs (such as a Baptismal Certificate, Form 137, NBI Clearance, Police Clearance, PhilHealth ID, or Barangay Clearance), provided that at least one of them bears your photo and signature."
+        },
+        {
+          "question": "What documents are accepted as Proof of Address for a Postal ID?",
+          "answer": "You can submit an original Barangay Certificate of Residency (issued within 3 months), a notarized Land or House Lease Contract, a Land Title, a utility or billing statement (electric, water, internet, bank, or credit card), a Municipal/Barangay ID, or an Insurance Policy/Receipt."
+        },
+        {
+          "question": "Can a minor apply for a Postal ID if the utility bill is not under their name?",
+          "answer": "Yes. For applicants below 18 years old, the Proof of Address document may be under the name of either parent or their legal guardian."
+        },
+        {
+          "question": "How much does a Postal ID cost and how long is it valid?",
+          "answer": "Regular processing costs PHP 550, while rush processing costs PHP 650. Once issued, the Postal ID is valid for 3 years."
+        },
+        {
+          "question": "How do I receive my Postal ID after biometric capture?",
+          "answer": "After completing your application and digital photo/fingerprint capture at an ID capture station, your Postal ID will be delivered directly to your mailing address."
+        }
+      ]
+    },
+    {
+      "category": "Philippine Passport",
+      "questions": [
+        {
+          "question": "Can I walk in at a DFA office to apply for a first-time Philippine Passport?",
+          "answer": "No. A confirmed online appointment through the official DFA Passport Appointment System (passport.gov.ph) is required before appearing at a DFA office."
+        },
+        {
+          "question": "What are the basic requirements for first-time adult passport applicants?",
+          "answer": "You need a confirmed online appointment, duly accomplished application form, DFA e-receipt (proof of payment), PSA-issued Certificate of Live Birth, at least one valid government-issued ID, and photocopies of your documents."
+        },
+        {
+          "question": "How much are the regular and rush processing fees for a Philippine Passport?",
+          "answer": "Regular processing costs PHP 950, while rush processing costs PHP 1,200."
+        },
+        {
+          "question": "How long is a Philippine Passport valid for adults?",
+          "answer": "For applicants aged 18 years old and above, a Philippine Passport is valid for 10 years."
+        }
+      ]
+    },
+    {
+      "category": "Philippine National ID (PhilSys)",
+      "questions": [
+        {
+          "question": "Do I need an online appointment to register for the Philippine National ID (PhilSys)?",
+          "answer": "No. Online appointments are not required. You can walk in directly to the nearest designated PhilSys registration center with your accomplished Form 1A and accepted supporting documents."
+        },
+        {
+          "question": "What biometrics are captured during PhilSys registration?",
+          "answer": "Registration personnel will capture your front-facing photograph, fingerprints, and iris scan."
+        },
+        {
+          "question": "What if I don't have a Primary Document for National ID registration?",
+          "answer": "You may present any accepted Secondary Document such as a PSA/NSO Birth Certificate with BReN, LCRO Birth Certificate, NBI Clearance, Police Clearance, Postal ID, TIN ID, PhilHealth ID, School ID, or Barangay Clearance/ID."
+        },
+        {
+          "question": "How can I use my National ID while waiting for the physical card?",
+          "answer": "Keep your transaction slip or reference number after registration. Once your data is validated, you can access and download your Digital National ID through the official portal at national-id.gov.ph."
+        }
+      ]
+    },
+    {
+      "category": "Driver's License (Non-Professional)",
+      "questions": [
+        {
+          "question": "What are the requirements to apply for a Non-Professional Driver's License?",
+          "answer": "You need a duly accomplished Application for Permits and Licenses (APL) Form, a valid Student-Driver's Permit, an electronically transmitted Medical Certificate from an LTO-accredited clinic (original and 1 photocopy), and a Practical Driving Course (PDC) Certificate (original, 1 photocopy, and electronically transmitted)."
+        },
+        {
+          "question": "What exams do I need to pass to get a Non-Professional Driver's License?",
+          "answer": "You must pass both the Automated Theoretical Examination and the Practical Driving Test at the LTO Licensing Office."
+        },
+        {
+          "question": "How much is the fee for a Non-Professional Driver's License and how long is it valid?",
+          "answer": "Processing fees start at around PHP 685 to PHP 753, and a newly issued Driver's License is valid for five (5) years."
+        }
+      ]
+    },
+    {
+      "category": "PSA Birth Certificate",
+      "questions": [
+        {
+          "question": "Do I need an appointment for a walk-in PSA Birth Certificate request?",
+          "answer": "Yes. A confirmed online appointment booked through the PSA CRS Appointment System is required for walk-in applications at any PSA Civil Registry System (CRS) outlet."
+        },
+        {
+          "question": "Can someone else claim my PSA Birth Certificate on my behalf?",
+          "answer": "Yes. Your representative must bring an authorization letter signed by you, along with valid government-issued IDs of both you (the document owner) and the representative."
+        },
+        {
+          "question": "How much does a PSA Birth Certificate cost?",
+          "answer": "Walk-in applications at a PSA CRS outlet cost PHP 155.00 per copy, while online delivery orders cost around PHP 365.00 per copy depending on the service and delivery location."
+        },
+        {
+          "question": "Does a PSA Birth Certificate expire?",
+          "answer": "No, a PSA Birth Certificate is valid for life. However, certain employers, schools, or government agencies may require a copy issued within the last 6 months."
+        }
+      ]
+    },
+    {
+      "category": "NBI Clearance",
+      "questions": [
+        {
+          "question": "How much is the NBI Clearance fee?",
+          "answer": "The regular fee is PHP 155.00 total (PHP 130.00 clearance fee plus PHP 25.00 system fee). It is free for qualified First-Time Jobseekers under RA 11261."
+        },
+        {
+          "question": "What should I bring to the NBI branch on my appointment date?",
+          "answer": "Bring your printed or digital NBI reference number, proof of payment/receipt, and two (2) valid original government-issued IDs."
+        },
+        {
+          "question": "What happens if I miss my scheduled NBI Clearance appointment date?",
+          "answer": "Once your payment is marked successful on the portal, NBI grants a 15-day grace window after your target appointment date during which you can still visit your selected branch for biometrics."
+        },
+        {
+          "question": "What does it mean if my NBI Clearance gets a 'HIT'?",
+          "answer": "A 'HIT' means your name matched or is similar to a person with a record in the NBI database. You will be given a scheduled return date so NBI personnel can verify and clear your record before printing."
+        },
+        {
+          "question": "How long is an NBI Clearance valid?",
+          "answer": "An issued NBI Clearance is valid for 1 year."
+        }
+      ]
+    },
+    {
+      "category": "Police Clearance",
+      "questions": [
+        {
+          "question": "How do I apply for a National Police Clearance?",
+          "answer": "Create an account on the PNP National Police Clearance System (pnpclearance.ph), complete your profile, book an appointment at your preferred police station, pay the fee online, and appear at the station with your reference number, payment receipt, and two (2) valid original government IDs."
+        },
+        {
+          "question": "How much is the Police Clearance fee and what payment methods are accepted?",
+          "answer": "The clearance fee is PHP 150.00 plus payment channel transaction fees (payable via Landbank, GCash, Maya, 7-Eleven, etc.), or free for qualified First-Time Jobseekers under RA 11261."
+        },
+        {
+          "question": "How long is a Police Clearance valid?",
+          "answer": "An issued Police Clearance is valid for 6 months."
+        }
+      ]
+    },
+    {
+      "category": "Barangay Clearance",
+      "questions": [
+        {
+          "question": "What are the requirements to get a Barangay Clearance?",
+          "answer": "You need an accomplished Barangay Clearance Application Form, a valid government-issued ID, Proof of Residency (such as a utility bill, lease agreement, or landlord endorsement, usually requiring at least 6 months of residency), a Community Tax Certificate (Cedula), and payment of the barangay fee."
+        },
+        {
+          "question": "How much does a Barangay Clearance cost and how long is it valid?",
+          "answer": "Fees typically range from PHP 20.00 to PHP 100.00 depending on the barangay and purpose (free for First-Time Jobseekers under RA 11261). It is valid for 6 months to 1 year depending on the issuing barangay."
+        }
+      ]
+    },
+    {
+      "category": "Social Security System (SSS)",
+      "questions": [
+        {
+          "question": "Can I generate my SS Number completely online?",
+          "answer": "Yes. Visit the SSS website (sss.gov.ph/become-an-sss-member), complete the Registrant Record Verification, open the email link sent to you, fill out your personal and beneficiary details, create your My.SSS User ID, and click Generate SS Number."
+        },
+        {
+          "question": "How long is the SSS online registration email link valid?",
+          "answer": "The application link sent to your email by SSS is valid for five (5) calendar days only. If it expires, you will need to restart the registration request."
+        },
+        {
+          "question": "What file format and size are required when uploading supporting documents to SSS?",
+          "answer": "Upload a clear, readable colored image of an accepted ID or PSA Birth Certificate in JPEG or PDF format with a maximum file size of 3 MB. SSS also allows you to proceed and submit them later if unavailable at the moment."
+        },
+        {
+          "question": "What documents should I save after generating my SS Number?",
+          "answer": "Download and save copies of your SS Number Slip, Transaction Number Slip, and Personal Record / E-1 or E-6 Form sent to your email, and activate your My.SSS web account."
+        }
+      ]
+    },
+    {
+      "category": "Government Service Insurance System (GSIS)",
+      "questions": [
+        {
+          "question": "Who is eligible for GSIS membership?",
+          "answer": "GSIS membership covers eligible employees working in government agencies."
+        },
+        {
+          "question": "Can I register for GSIS membership online by myself?",
+          "answer": "No. GSIS membership is processed through your government agency's Human Resource (HR) Office or Agency Authorized Officer (AAO) by submitting an accomplished Membership Information Sheet (MIS) and appointment documents."
+        },
+        {
+          "question": "What number should I ask from my HR or AAO once my GSIS membership is processed?",
+          "answer": "Ask your HR Office or AAO for your Business Partner (BP) Number and instructions on how to access your GSIS member records."
+        }
+      ]
+    },
+    {
+      "category": "Philippine Health Insurance Corporation (PhilHealth)",
+      "questions": [
+        {
+          "question": "What is the difference between registering for a PIN and creating a Member Portal login on PhilHealth?",
+          "answer": "If you do not have a PhilHealth Identification Number (PIN) yet, select the Online Membership Registration option. Do not use the regular login or account creation button until you have already been issued a PIN."
+        },
+        {
+          "question": "What forms and documents are needed for PhilHealth registration?",
+          "answer": "You need a duly accomplished PhilHealth Member Registration Form (PMRF) along with at least one valid government-issued ID and/or a PSA-issued Birth Certificate."
+        },
+        {
+          "question": "Where do I submit my PMRF if I am registering through an employer versus as an informal economy member?",
+          "answer": "If registering through an employer, submit two (2) copies of your accomplished PMRF to your company's HR Department. If registering under the informal economy (voluntary/self-employed), register online or submit two copies to a PhilHealth Local Health Insurance Office (LHIO) or PhilHealth Express outlet."
+        }
+      ]
+    },
+    {
+      "category": "Pag-IBIG Fund (HDMF)",
+      "questions": [
+        {
+          "question": "How do I register for Pag-IBIG membership online?",
+          "answer": "Go to Virtual Pag-IBIG (pagibigfundservices.com/virtualpagibig/Membership.aspx), click 'Be a Member', select 'Register', fill out the Member's Data Form (MDF), and upload your valid ID."
+        },
+        {
+          "question": "Do I need proof of income to register for Pag-IBIG if I am unemployed or a first-time jobseeker?",
+          "answer": "No. Proof of income is not required for applicants who are not yet employed or are first-time jobseekers."
+        },
+        {
+          "question": "What is the difference between the Pag-IBIG RTN and MID Number?",
+          "answer": "The Registration Tracking Number (RTN) is a temporary reference number sent via SMS or email immediately after submitting your online registration. Once Pag-IBIG verifies and approves your application, you will receive your permanent Pag-IBIG Membership Identification (MID) Number."
+        }
+      ]
+    },
+    {
+      "category": "Tax Identification Number (TIN)",
+      "questions": [
+        {
+          "question": "How can I apply for a TIN online if I am unemployed or a first-time jobseeker?",
+          "answer": "Visit the BIR ORUS portal (orus.bir.gov.ph), create an individual account without an existing TIN, and select 'Get TIN for Filipino Citizen – E.O. 98 / One-Time Taxpayer' (BIR Form 1904)."
+        },
+        {
+          "question": "How long do I have to verify my BIR ORUS account email?",
+          "answer": "You must click the verification link sent to your registered email within 24 hours to activate your ORUS account."
+        },
+        {
+          "question": "What documents must be uploaded in BIR ORUS when applying for a TIN?",
+          "answer": "You must upload a scanned copy of a valid government-issued ID showing your name, address, and birthdate (plus proof of residence if your ID lacks an address), a selfie holding the same ID, and a First-Time Jobseeker Barangay Certification if applicable."
+        },
+        {
+          "question": "How long does it take to receive my TIN through BIR ORUS, and is there any fee?",
+          "answer": "Applying for a TIN is free. According to the BIR guide, you will receive an email notification of your application result typically within three (3) working days, after which you can view your TIN in your ORUS Profile."
+        }
+      ]
+    }
+  ]
+}
