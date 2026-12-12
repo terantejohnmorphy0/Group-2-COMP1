@@ -1,0 +1,46 @@
+{% extends "fixed.html" %}
+
+{% block title %}Search Results{% endblock %}
+
+{% block header %}
+     <h1>Search Results</h1>
+     <p>Results for: {{ query }} </p>
+{% endblock %}
+
+{% block content %}
+
+    {% if query %}
+
+        {% if results %}
+
+            <p>Found {{ results|length }} result(s).</p>
+
+            {% for result in results %}
+
+                <div class="search_result">
+
+                    <h3>
+                        <a href="{{ result.url }}">
+                            {{ result.title }}
+                        </a>
+                    </h3>
+
+                    <p>Category: {{ result.category }}</p>
+
+                </div>
+
+            {% endfor %}
+
+        {% else %}
+
+            <p>No results found for "{{ query }}".</p>
+
+        {% endif %}
+
+    {% else %}
+
+        <p>Please enter a keyword in the search bar.</p>
+
+    {% endif %}
+
+{% endblock %}
