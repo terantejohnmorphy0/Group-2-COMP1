@@ -8,13 +8,13 @@
     
     <meta name="viewport"   
     
-    content="width=device-width, initial-scale=1.0">
+                content="width=device-width, initial-scale=1.0">
     
     <title>{% block title %}GROUP 2{% endblock %}</title>
     
     <link rel="stylesheet"
     
-    href="{{ url_for('static', filename='design.css') }}">
+             href="{{ url_for('static', filename='design.css') }}">
     
     
 </head>
@@ -27,31 +27,37 @@
     <div class="logo"></div>
     
     <!-- Search bar -->
-    <form class="search_bar">
+    <form class="search_bar"
+    
+               action="{{ url_for('search') }}"
+    
+               method="GET">
     
     <img src = "{{ url_for('static', filename='search.jpg') }}" alt="search">
     
     <input type="search" 
     
-    name="query"
+                name="query"
+     
+                placeholder="Enter Keywords"
     
-    placeholder="Enter Keywords.">
+                required>
     
-    <!-- Menu button -->
     <button type="submit">
     
     </button>
-    
+     
 </form>
+
+     <!-- Menu button -->
     
     <button class="menu"
     
-    id="menu"
+                   id="menu"
     
-    aria-label="open menu"
+                   aria-label="open menu"
     
-    aria-expanded="false">
-    ☰
+                  aria-expanded="false">☰
     
 </button>
     
